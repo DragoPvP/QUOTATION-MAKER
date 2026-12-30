@@ -1,0 +1,14 @@
+# Client data: never commit
+past-quotations.js
+quotation-backup-*.json
+*.docx
+*.doc
+*.pdf
+*.xlsx
+*.xls
+
+# System files
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
